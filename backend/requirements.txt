@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+pandas
+openpyxl
+langgraph
+langchain
+openai
+playwright
+python-multipart
+python-dotenv
+requests
