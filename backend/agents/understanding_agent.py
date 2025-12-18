@@ -13,6 +13,9 @@ Return a JSON object with the following structure:
     "description": "Brief description of what this test is checking",
     "method": "HTTP method (GET, POST, PUT, DELETE, etc.)",
     "endpoint": "The API endpoint being tested",
+    precondition: "Precondition for the test",
+    "headers": null or the headers object,
+    requires_auth: "Does this endpoint require authentication? (yes or no)",
     "request_body": null or the request body object,
     "expected_status": HTTP status code expected (integer),
     "expected_response": "Expected response content or pattern",
@@ -24,7 +27,9 @@ Return a JSON object with the following structure:
 - Test Title: {state.get("test_title", "")}
 - Precondition: {state.get("precondition", "")}
 - Method: {state.get("api_method", "GET")}
+- Headers: {state.get("headers", "")}
 - Endpoint: {state.get("api_endpoint", "")}
+- requires_auth: {state.get("requires_auth", "no")}
 - Request Body: {state.get("api_request_body", "")}
 - Expected Status: {state.get("api_expected_status", 200)}
 - Expected Response: {state.get("api_expected_response", "")}"""
